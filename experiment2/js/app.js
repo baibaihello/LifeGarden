@@ -545,6 +545,28 @@ window.LG2_RUN_EXPERIMENT = async function () {
         '</p><p>完成码 <b class="code">' + escape(state.completion.code) + '</b></p><p>' + escape(cfg.COMPENSATION_TEXT) +
         '</p><p>请回到' + escape(cfg.PLATFORM === 'naodao' ? '脑岛' : cfg.PLATFORM === 'offline' ? '研究者处' : '招募平台') + '填写或提交完成码。</p>' +
         '<p>' + escape(cfg.RESOURCE_CARD) + '</p><div id="finishActions" class="stack"></div>');
+
+      // The same end screen serves completed and early-ended participation.
+      const debriefURL = new URL(cfg.DEBRIEF_URL || 'https://baibaihello.github.io/LifeGarden/experiment2/shuoming.html');
+      debriefURL.search = ''; debriefURL.hash = '';
+      const info = document.createElement('p');
+      info.append(document.createTextNode('这项研究全部结束以后，可以在这里看到它的说明：'));
+      const address = document.createElement('span');
+      address.textContent = debriefURL.href;
+      address.style.cssText = 'user-select:text;-webkit-user-select:text;overflow-wrap:anywhere';
+      const copy = document.createElement('button');
+      copy.type = 'button'; copy.textContent = '复制网址';
+      copy.style.cssText = 'font-size:14px;padding:6px 10px;margin-left:8px';
+      copy.onclick = async () => {
+        try { await navigator.clipboard.writeText(debriefURL.href); copy.textContent = '已复制'; }
+        catch {
+          const selection = window.getSelection(), range = document.createRange();
+          range.selectNodeContents(address); selection.removeAllRanges(); selection.addRange(range);
+          copy.textContent = '已选中，请复制';
+        }
+      };
+      info.append(address, copy);
+      $('finishActions').before(info);
       if (preview) {
         const restart=document.createElement('button');restart.textContent='重新预跑（从头开始）';restart.id='restartPrerun';
         restart.onclick=()=>{const url=new URL(location.href);url.searchParams.set('new','1');location.assign(url);};

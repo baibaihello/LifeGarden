@@ -1,10 +1,10 @@
 {
-  "materialHash": "1c4532b1c21521431ebce7cea4195200301e8192defb799f15bb67c158e333fe",
+  "materialHash": "e41578a21770c68da93507b23c11196be2fda4c9eb4fd45d902692ffd7849f18",
   "code": {
     "config.PILOT.js": "88bf6048403eeb413ca993ecc62ff1faa6ed226fecd989f1be9596994f3fcf95",
     "credamo.html": "0dce737e3a9ec28b4ff994a2849a7826c9bbf693fa2931e7430716a28687e28a",
-    "index.html": "09ac6242b254644914191f65d3860edf3440013aa52313804de4bcb5ce72d8b8",
-    "js/app.js": "17008048bddbaa0a847c8e4095984dd67431de84675349d563498f7d3b5b89c4",
+    "index.html": "1c1f236e688a2dbf3e44762adab6acd23fd53ff5c32f2ec0c9dfd3e3f76dd346",
+    "js/app.js": "d15738571f4621613e2d85ba78af38e3d48eca90420994a51fba0ad418e8b574",
     "js/bank.js": "c5ecaa6506b25d5aa2c8af759a4c061651591656f7d377662cf4e2d9e84a218f",
     "js/bootstrap.js": "4af190f468740e5b2cc702ffa352d5c463312d0f877524df76a5a311fe7dacec",
     "js/consent.js": "5cdf5f422ada57faa29c73866c4e8d3d301fec8247c01ac61998bed06572f4b3",
@@ -15,13 +15,14 @@
     "js/ui.js": "f0d11fcfab39dd4df4733c686b65f3ca570c1326cf5e6f0e84717d0f6ddc4440",
     "naodao.html": "5d8c051bf41347661e5ca26c80f4f2dd69d269606d402bd98abf6dd6ef0949ab",
     "offline.html": "73b5bd0d9db67219afb671a9d0f1d3556f901d57799cb2be45bcf3b795ce0804",
-    "pilot.html": "0f3672246dc1266c383596e0687a348d1f21b1e3f51889ba05ecc1eaf2e2cb57",
+    "pilot.html": "78412d37e57b722d74dda860957804120c610cb09af36442d6bad88f58888ada",
     "player/R.html": "bfec5a85572678d8a99335ba4288e40a29b061ddb63f2807e623a2a2738b9374",
     "player/S.html": "5976d8c3bd2921063692f03d53543b707fde7b5341e3828df5496e6e1f412b49",
     "player/bridge.js": "14a3c5d4a6df00f53de9981e73de13a101ba0edc7cf779f1b3d9704aea272d99",
     "player/common.html": "0a0feeec2edf0434ee6244d05bc96b776e0e60df3249e0fe94cec32db84769dd",
     "styles.css": "e97d55f86c91ff5ea5712b57887c7614f0697b7e48c0ea8c747945f251ed2d8c",
-    "vendor/jspsych.js": "0715e5c588db45d4cda0ad8f4a22e1e6faf9ee75bcb863f9c0afa2a35ba78eb7"
+    "vendor/jspsych.js": "0715e5c588db45d4cda0ad8f4a22e1e6faf9ee75bcb863f9c0afa2a35ba78eb7",
+    "shuoming.html": "77931951f912740203f74be62785047ec53fdc8141990299d74b6cdd0abfcf7d"
   },
   "media": {
     "player/media/C.m4a": {
